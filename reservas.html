@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoRent Reservas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arbutus&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>AutoRent</h1>
+
+    <form action="" id="reservaPost">
+        <fieldset>
+            <legend>Cadastrar Reserva</legend>
+
+            <label for="">Nome do Cliente: </label>
+            <input type="text" id="nomeCliente">
+
+            <label for="">Data de Início: </label>
+            <input type="date" id="dataInicio">
+
+            <label for="">Data do fim: </label>
+            <input type="date" id="dataFim">
+
+            <label for="">Id do Veículo Alugado: </label>
+            <input type="number" id="veiculoId">
+
+            
+            <label for="">Veículo:</label> 
+            <select name="veiculo" id="veiculo">
+                
+            </select>
+            
+
+            <button type="submit" id="btnEfetuarReserva">Efetuar Reserva</button>
+
+        </fieldset>
+    </form>    
+
+    <section class="cards" id="cards"></section>
+
+    <button class="trocaPagina"><a href="index.html">Página de Veículos</a></button>
+
+    <script src="reservas.js"></script>
+
+</body>
+</html>

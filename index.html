@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoRent</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arbutus&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>AutoRent</h1>
+
+    
+
+    <form action="" id="veiculoPost">
+        <fieldset>
+            <legend>Cadastrar Veículo</legend>
+
+            <label for="">Placa do carro: </label>
+            <input type="text" id="placa">
+
+            <label for="">Marca: </label>
+            <input type="text" id="marca">
+
+            <label for="">Modelo: </label>
+            <input type="text" id="modelo">
+
+            <label for="">Ano: </label>
+            <input type="number" id="ano">
+
+            <label for="">Preço de aquisição: </label>
+            <input type="number" name="" id="precoAquisicao">
+
+            <!-- <label for="">Há alerta de manutenção? </label>
+            <input type="text" list="manutencao"> <br>
+            <datalist id="manutencao">
+                <option value="Sim"></option>
+                <option value="Não"></option>
+            </datalist> -->
+
+            <p class="form-paragraph">Há alerta de manutenção?</p>
+            <div class="radio-group">
+                <label><input type="radio" name="manutencao" value="true" id="manutencaoTrue">Sim</label>
+                <label><input type="radio" name="manutencao" value="false" id="manutencaoFalse">Não</label>
+            </div>
+
+            <button type="submit" id="btnCadastrarVeiculo">Cadastrar veículo</button>
+
+        </fieldset>
+    </form>
+
+    <section class="cards" id="cards"></section>
+
+
+    <button class="trocaPagina"><a href="reservas.html">Página de Reservas</a></button>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
